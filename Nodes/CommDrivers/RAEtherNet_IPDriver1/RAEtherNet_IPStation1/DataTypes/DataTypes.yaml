@@ -1,0 +1,2430 @@
+Name: DataTypes
+Type: FolderType
+Children:
+- Class: DataType
+  Name: aoi_MagnetLock
+  Id: g=47a0585ca65d2a3d05fcacc21505539e
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "aoi_MagnetLock",
+    "DataType": {
+     "IdType": 2,
+     "Id": "47a0585ca65d2a3d05fcacc21505539e",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inAccessReqButton",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inDoorResetButton",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inSystemIsStopped",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inLockedFeedback1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inLockedFeedback2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inInputHardwareStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "inOutputHardwareStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outSystemStopReq",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outLockDoor",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outAccessReqIndicator",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outDoorResetIndicator",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outDoorIsLocked",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outFeedbackFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "outAccessReqFault",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"aoi_MagnetLock"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_HMI_Valve
+  Id: g=7d0b54054e63a68adda097f4403876a8
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_HMI_Valve",
+    "DataType": {
+     "IdType": 2,
+     "Id": "7d0b54054e63a68adda097f4403876a8",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "cfgTag",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "cfg_Desc",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "aoi",
+      "DataType": {
+       "IdType": 2,
+       "Id": "081cfc74a9f62fe195fb88378903e562",
+       "Namespace": 30
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_HMI_Valve"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_HM_1734_OB8
+  Id: g=efc17e484b98b843b3fa601815cdb624
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_HM_1734_OB8",
+    "DataType": {
+     "IdType": 2,
+     "Id": "efc17e484b98b843b3fa601815cdb624",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "ModuleSts",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "cfg_Tag",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "cfg_Desc",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_HM_1734_OB8"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: AOI_CROUT
+  Id: g=9feee4bb9dfcc35051d7ad99f6a6e863
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AOI_CROUT",
+    "DataType": {
+     "IdType": 2,
+     "Id": "9feee4bb9dfcc35051d7ad99f6a6e863",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Feedback_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Feedback_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Input_Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Output_Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Enable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OK",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OUT_1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OUT_2",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FP",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Status",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AOI_CROUT"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_FromSafety
+  Id: g=ea090c8754451b905311994d3d0410ad
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_FromSafety",
+    "DataType": {
+     "IdType": 2,
+     "Id": "ea090c8754451b905311994d3d0410ad",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "robotDoorSystemStopRequest",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "robotDoorAccessReqIndicator",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "robotDoorResetIndicator",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "gantryDoorSystemStopRequest",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "gantryDoorAccessReqIndicator",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "gantryDoorResetIndicator",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "safetyZoneEnabled",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "safetyZoneEnabledOffDelayed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "estopZoneEnabled",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "estopZoneEnabledOffDelayed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "estopsHealthy",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "doorsHealthy",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "safetyZoneReadyToReset",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_FromSafety"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: AOI_Clocks
+  Id: g=1ea6cf7473cb52993286df893b1eead9
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AOI_Clocks",
+    "DataType": {
+     "IdType": 2,
+     "Id": "1ea6cf7473cb52993286df893b1eead9",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DOW",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Pulse_Second",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pulse_Minute",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pulse_Hour",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pulse_Day",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pulse_Month",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pulse_Year",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Flash_100_100",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Flash_200_200",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Flash_500_500",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Flash_900_100",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Flash_1000_1000",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AOI_Clocks"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_cfg_String_8pt_Block
+  Id: g=aaa276818123ca27b2d1cffd391ee0ee
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_cfg_String_8pt_Block",
+    "DataType": {
+     "IdType": 2,
+     "Id": "aaa276818123ca27b2d1cffd391ee0ee",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "cfg_String",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_cfg_String_8pt_Block"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_HM_1734_OB8S
+  Id: g=e0ead0112d98b4e767929af119208021
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_HM_1734_OB8S",
+    "DataType": {
+     "IdType": 2,
+     "Id": "e0ead0112d98b4e767929af119208021",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "ModuleSts",
+      "DataType": {
+       "IdType": 2,
+       "Id": "4baef4f0b5021376921b77ae9cba83d8",
+       "Namespace": 30
+      }
+     },{
+      "Name": "cfgTag",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "cfgDescription",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "ModuleOut",
+      "DataType": {
+       "IdType": 2,
+       "Id": "ed5430be6c462c9be96af659ade78cd3",
+       "Namespace": 30
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_HM_1734_OB8S"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_OB8S_Safety1:I:0'
+  Id: g=4baef4f0b5021376921b77ae9cba83d8
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_OB8S_Safety1:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "4baef4f0b5021376921b77ae9cba83d8",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "RunMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ConnectionFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt00OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt01OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt02OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt03OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt04OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt05OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt06OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt07OutputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_OB8S_Safety1:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_OB8S:O:0'
+  Id: g=ed5430be6c462c9be96af659ade78cd3
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_OB8S:O:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "ed5430be6c462c9be96af659ade78cd3",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "Pt00Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt01Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt02Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt03Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt04Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt05Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt06Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt07Data",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_OB8S:O:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_Mes
+  Id: g=a03c363225880328efc5feff643ab233
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_Mes",
+    "DataType": {
+     "IdType": 2,
+     "Id": "a03c363225880328efc5feff643ab233",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "skuId",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "skuDescription",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "traysPerCarton",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "traysPerLayer",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "trayLength",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "trayHeight",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "trayWidth",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "trayFilm",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "trayLabelType",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "productType",
+      "DataType": {
+       "Id": 12
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_Mes"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: 'AB:1734_IB8S_Safety2:I:0'
+  Id: g=7788ae8fb9522969f4ce53b7147a0b03
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:1734_IB8S_Safety2:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "7788ae8fb9522969f4ce53b7147a0b03",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "RunMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ConnectionFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt00Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt01Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt02Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt03Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt04Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt05Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt06Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt07Data",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt00Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt01Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt02Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt03Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt04Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt05Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt06Status",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Pt07Status",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:1734_IB8S_Safety2:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_HM_1734_IB8
+  Id: g=aa193e81dad28e027f2127feccab392f
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_HM_1734_IB8",
+    "DataType": {
+     "IdType": 2,
+     "Id": "aa193e81dad28e027f2127feccab392f",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 2
+      }
+     },{
+      "Name": "ModuleSts",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "cfg_Tag",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "cfg_Desc",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_HM_1734_IB8"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: AOI_PF525
+  Id: g=dd1664838debf380282f2af9c8df2490
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AOI_PF525",
+    "DataType": {
+     "IdType": 2,
+     "Id": "dd1664838debf380282f2af9c8df2490",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_FWD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_REV",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Safety_OK",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Isolator",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Fault_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ready",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Running_FWD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Running_REV",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Stopped",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Faulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Isol_FLT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FStart_FLT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FStop_Alarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Fts_Tmr_SP",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Auto_Speed_SP",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Manual_Mode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Manual_Speed_SP",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Frequency_PV",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Amps_PV",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Volts_PV",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Fault_Code",
+      "DataType": {
+       "Id": 4
+      }
+     },{
+      "Name": "Permissive",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "GUI_STS",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "GUI_CMD",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Comm_FLT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Drive_FLT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "GUI_State",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "FTRun_TMR",
+      "DataType": {
+       "IdType": 2,
+       "Id": "bb91a02a8435189d7ef5e694452eb5d2",
+       "Namespace": 30
+      }
+     },{
+      "Name": "Man_REV",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Man_FWD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_Man",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AOI_PF525"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_HM_1734_IB8S
+  Id: g=b9f5e33f09cfaa6a903222e963c1293d
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_HM_1734_IB8S",
+    "DataType": {
+     "IdType": 2,
+     "Id": "b9f5e33f09cfaa6a903222e963c1293d",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "Module",
+      "DataType": {
+       "IdType": 2,
+       "Id": "7788ae8fb9522969f4ce53b7147a0b03",
+       "Namespace": 30
+      }
+     },{
+      "Name": "cfgTag",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "cfgDesc",
+      "DataType": {
+       "Id": 12
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_HM_1734_IB8S"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_RobotCommand1
+  Id: g=bce89662abcdb746dbe661b7192cd8d2
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_RobotCommand1",
+    "DataType": {
+     "IdType": 2,
+     "Id": "bce89662abcdb746dbe661b7192cd8d2",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "externalStart",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "moveEnable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ackError",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "drivesOn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "drivesOff",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "startMain",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "softStop",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "cycleStop",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "homePosReq",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "servicePosReq",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "I_O_ACTCONF",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "abortSeq",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "stopRobot",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resetProgram",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "spare_bit14",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "spare_bit15",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_RobotCommand1"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_System
+  Id: g=119aceb3b93e5e987e3f5e2c29bf2818
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_System",
+    "DataType": {
+     "IdType": 2,
+     "Id": "119aceb3b93e5e987e3f5e2c29bf2818",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "airPressureOk",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "starting",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "running",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "stopping",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "processStopped",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "motorsStopped",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "stopped",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "autoMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "manualMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "startCommand",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "stopCommand",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resetOneShot",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "faultCycleStopReq",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "faultQuickStopReq",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "faultNoticeOnly",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resetPulse",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resetPulseDelayed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "resetOneShotDelayed",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_System"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: AOI_Relay
+  Id: g=2b56ced423273f4b667e8f73acaa9d0d
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AOI_Relay",
+    "DataType": {
+     "IdType": 2,
+     "Id": "2b56ced423273f4b667e8f73acaa9d0d",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Manual_Mode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Permissive",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_On",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Manual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Ready",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "STS",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "CMD",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Relay_Coil",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Man_On",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_Man",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AOI_Relay"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: ALARM_DIGITAL
+  Id: g=722ec4af8c134c55cb4d9826736ed910
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "ALARM_DIGITAL",
+    "DataType": {
+     "IdType": 2,
+     "Id": "722ec4af8c134c55cb4d9826736ed910",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "In",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Condition",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AckRequired",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Latched",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgAck",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperAck",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgSuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperSuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgUnsuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperUnsuppress",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperShelve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgUnshelve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperUnshelve",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgDisable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperDisable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgEnable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OperEnable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "AlarmCountReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "UseProgTime",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ProgTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "Severity",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "MinDurationPRE",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ShelveDuration",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "MaxShelveDuration",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InAlarm",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Acked",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InAlarmUnack",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Suppressed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Shelved",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Disabled",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Commissioned",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "MinDurationACC",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "AlarmCount",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InAlarmTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "AckTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "RetToNormalTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "AlarmCountResetTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "ShelveTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "UnshelveTime",
+      "DataType": {
+       "Id": 8
+      }
+     },{
+      "Name": "Status",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InstructFault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InFaulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SeverityInv",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"ALARM_DIGITAL"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_HmiToPlc
+  Id: g=53ae53b90fd1ebea7290bea4c22f4328
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_HmiToPlc",
+    "DataType": {
+     "IdType": 2,
+     "Id": "53ae53b90fd1ebea7290bea4c22f4328",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "systemStart",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "systemStop",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "systemReset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "manualMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "autoMode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "robot1VacOff",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "robot2VacOff",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "gantryVacOff",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_HmiToPlc"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: aoi_HMI_Valve_2_POS
+  Id: g=081cfc74a9f62fe195fb88378903e562
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "aoi_HMI_Valve_2_POS",
+    "DataType": {
+     "IdType": 2,
+     "Id": "081cfc74a9f62fe195fb88378903e562",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "in_System_Man_Mode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HMI_PB_Auto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HMI_PB_Man",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HMI_PB_Extend",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HMI_PB_Retract",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "HMI_PB_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "in_Man_Mode_FB",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "in_Cylinder_Status_FB",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "out_Cylinder_Man_Mode_Enable",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "out_Cylinder_Extend_CMD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "out_Cylinder_Retracted_CMD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "out_Cylinder_Reset_Req_CMD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ind_HMI_Cylinder_Fault",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ind_HMI_Cylinder_Transition",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ind_HMI_Cylinder_Extended",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ind_HMI_Cylinder_Retracted",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"aoi_HMI_Valve_2_POS"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_HM_FESTO_CX
+  Id: g=adefe97e0c5dec3b97fa1d68d4e6d0b1
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_HM_FESTO_CX",
+    "DataType": {
+     "IdType": 2,
+     "Id": "adefe97e0c5dec3b97fa1d68d4e6d0b1",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "Connection_Faulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Input",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "cfg_Tag_In",
+      "DataType": {
+       "IdType": 2,
+       "Id": "aaa276818123ca27b2d1cffd391ee0ee",
+       "Namespace": 30
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "cgf_Decs_In",
+      "DataType": {
+       "IdType": 2,
+       "Id": "aaa276818123ca27b2d1cffd391ee0ee",
+       "Namespace": 30
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [8]
+     },{
+      "Name": "Output",
+      "DataType": {
+       "Id": 2
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [2]
+     },{
+      "Name": "cfg_Tag_Out",
+      "DataType": {
+       "IdType": 2,
+       "Id": "aaa276818123ca27b2d1cffd391ee0ee",
+       "Namespace": 30
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [2]
+     },{
+      "Name": "cfg_Desc_Out",
+      "DataType": {
+       "IdType": 2,
+       "Id": "aaa276818123ca27b2d1cffd391ee0ee",
+       "Namespace": 30
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [2]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_HM_FESTO_CX"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: AOI_Vacuum_Generator
+  Id: g=04deaa8008e614e679916b2a705e6f67
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AOI_Vacuum_Generator",
+    "DataType": {
+     "IdType": 2,
+     "Id": "04deaa8008e614e679916b2a705e6f67",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Vacuum_Sensor",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Manual_Mode",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_Vac_On",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_Vac_Off",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Fault_Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Vac_Time_SP",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Blow_Time_SP",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "FLT_Tmr_SP",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Auto",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Manual",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Faulted",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "STS",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "CMD",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "Vac_Solenoid",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Blow_Solenoid",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Vacuum_Present",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Vac_On_Command",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "_Man_Vac_On",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Auto_Man",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AOI_Vacuum_Generator"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: HMI_Mesage
+  Id: g=9d7ef811a6f0356b1d2fbb73c4a48860
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "HMI_Mesage",
+    "DataType": {
+     "IdType": 2,
+     "Id": "9d7ef811a6f0356b1d2fbb73c4a48860",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "Mode",
+      "DataType": {
+       "Id": 12
+      }
+     },{
+      "Name": "State",
+      "DataType": {
+       "Id": 12
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"HMI_Mesage"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_Hmi
+  Id: g=fbeac220b4b7000cf81d51c5f12bb227
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_Hmi",
+    "DataType": {
+     "IdType": 2,
+     "Id": "fbeac220b4b7000cf81d51c5f12bb227",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "HmiToPlc",
+      "DataType": {
+       "IdType": 2,
+       "Id": "53ae53b90fd1ebea7290bea4c22f4328",
+       "Namespace": 30
+      }
+     },{
+      "Name": "PlcToHmi",
+      "DataType": {
+       "IdType": 2,
+       "Id": "7054382dd6195b4981d15a5f1acb2d94",
+       "Namespace": 30
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_Hmi"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: AOI_YZ_Gantry_IP
+  Id: g=bf4b00feefc0a576906496cf10fca09b
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AOI_YZ_Gantry_IP",
+    "DataType": {
+     "IdType": 2,
+     "Id": "bf4b00feefc0a576906496cf10fca09b",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TargetPositionY",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "TargetPositionZ",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "ActualPositionY",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "ActualPositionZ",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Tolerance",
+      "DataType": {
+       "Id": 10
+      }
+     },{
+      "Name": "Settling_Time",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InPosition",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AOI_YZ_Gantry_IP"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: udt_PlcToHmi
+  Id: g=7054382dd6195b4981d15a5f1acb2d94
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "udt_PlcToHmi",
+    "DataType": {
+     "IdType": 2,
+     "Id": "7054382dd6195b4981d15a5f1acb2d94",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "systemStartPressed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "systemStopPressed",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "systemResetPressed",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"udt_PlcToHmi"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: TIMER
+  Id: g=bb91a02a8435189d7ef5e694452eb5d2
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "TIMER",
+    "DataType": {
+     "IdType": 2,
+     "Id": "bb91a02a8435189d7ef5e694452eb5d2",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "PRE",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ACC",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "EN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "TT",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DN",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"TIMER"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: DCI_STOP
+  Id: g=2faf50b0ce7c3f17a563b4d718ae37b0
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "DCI_STOP",
+    "DataType": {
+     "IdType": 2,
+     "Id": "2faf50b0ce7c3f17a563b4d718ae37b0",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "EnableIn",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ChannelA",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ChannelB",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "InputStatus",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "Reset",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "RestartType",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "ColdStartType",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "SafetyFunction",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "InputType",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "DiscrepancyTime",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "EnableOut",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "O1",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FP",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "FaultCode",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "DiagnosticCode",
+      "DataType": {
+       "Id": 6
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"DCI_STOP"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
+  Name: COUNTER
+  Id: g=67b9e128507a3ecba26adde5b0a6bc19
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "COUNTER",
+    "DataType": {
+     "IdType": 2,
+     "Id": "67b9e128507a3ecba26adde5b0a6bc19",
+     "Namespace": 30
+    },
+    "Fields": [{
+      "Name": "PRE",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "ACC",
+      "DataType": {
+       "Id": 6
+      }
+     },{
+      "Name": "CU",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "CD",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "DN",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "OV",
+      "DataType": {
+       "Id": 1
+      }
+     },{
+      "Name": "UN",
+      "DataType": {
+       "Id": 1
+      }
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"COUNTER"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding

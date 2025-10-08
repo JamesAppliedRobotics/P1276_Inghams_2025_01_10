@@ -1,0 +1,38 @@
+Name: 'Program:P20_TrayPickRobot2'
+Type: FolderType
+Children:
+- Name: dropVacuum
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:P20_TrayPickRobot2.dropVacuum"
+  - Name: Description
+    Type: RAEtherNetIPMetaTag
+    DataType: String
+    Value: "LOCAL"
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Program:P20_TrayPickRobot2.dropVacuum.@Description"
+- Name: nextState
+  Id: g=3032deb6f6517d9d7fafeabf2082bb0d
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:P20_TrayPickRobot2.nextState"
+  - Name: Description
+    Type: RAEtherNetIPMetaTag
+    DataType: String
+    Value: "LOCAL"
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Program:P20_TrayPickRobot2.nextState.@Description"

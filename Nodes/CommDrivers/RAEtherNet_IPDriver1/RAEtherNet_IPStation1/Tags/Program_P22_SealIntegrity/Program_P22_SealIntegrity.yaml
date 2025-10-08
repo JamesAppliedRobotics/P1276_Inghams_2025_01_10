@@ -1,0 +1,28 @@
+Name: 'Program:P22_SealIntegrity'
+Type: FolderType
+Children:
+- Name: ratePerMin
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:P22_SealIntegrity.ratePerMin"
+  - Name: Description
+    Type: RAEtherNetIPMetaTag
+    DataType: String
+    Value: "LOCAL"
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Program:P22_SealIntegrity.ratePerMin.@Description"
+- Name: temp_Always_pass
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:P22_SealIntegrity.temp_Always_pass"

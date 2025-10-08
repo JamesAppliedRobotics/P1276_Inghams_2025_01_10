@@ -1,0 +1,732 @@
+Name: Gantry
+Type: FolderType
+Children:
+- Name: HMI_U6701
+  Id: g=aebee258bbc90c0e9ba9f0b0c6129371
+  Type: udt_HM_FESTO_CX
+  DataType: udt_HM_FESTO_CX
+  Children:
+  - Name: Connection_Faulted
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U6701.Connection_Faulted"
+  - Name: Input
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U6701.Input"
+  - Name: cfg_Tag_In
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[1].cfg_String"
+    - Name: 2
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[2].cfg_String"
+    - Name: 3
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[3].cfg_String"
+    - Name: 4
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[4].cfg_String"
+    - Name: 5
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[5].cfg_String"
+    - Name: 6
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[6].cfg_String"
+    - Name: 7
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_In[7].cfg_String"
+  - Name: cgf_Decs_In
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[1].cfg_String"
+    - Name: 2
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[2].cfg_String"
+    - Name: 3
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[3].cfg_String"
+    - Name: 4
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[4].cfg_String"
+    - Name: 5
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[5].cfg_String"
+    - Name: 6
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[6].cfg_String"
+    - Name: 7
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cgf_Decs_In[7].cfg_String"
+  - Name: Output
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    ValueRank: OneDimension
+    ArrayDimensions: [2]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U6701.Output"
+  - Name: cfg_Tag_Out
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [2]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_Out[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Tag_Out[1].cfg_String"
+  - Name: cfg_Desc_Out
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [2]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Desc_Out[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6701.cfg_Desc_Out[1].cfg_String"
+- Name: V6714
+  Id: g=6b6d948348f79eb85636502b606ac37c
+  Type: udt_HMI_Valve
+  DataType: udt_HMI_Valve
+  Children:
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "V6714.cfgTag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "V6714.cfg_Desc"
+  - Name: aoi
+    Type: aoi_HMI_Valve_2_POS
+    DataType: aoi_HMI_Valve_2_POS
+    Children:
+    - Name: Description
+      Type: RAEtherNetIPMetaTag
+      DataType: String
+      Value: "HMI - Interface Controls for a Double Solenoid Pneumatic Cylinder"
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.@Description"
+    - Name: EnableIn
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.EnableIn"
+      - Name: Description
+        Type: RAEtherNetIPMetaTag
+        DataType: String
+        Value: "Enable Input - System Defined Parameter"
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "V6714.aoi.EnableIn.@Description"
+    - Name: EnableOut
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.EnableOut"
+      - Name: Description
+        Type: RAEtherNetIPMetaTag
+        DataType: String
+        Value: "Enable Output - System Defined Parameter"
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "V6714.aoi.EnableOut.@Description"
+    - Name: in_System_Man_Mode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.in_System_Man_Mode"
+    - Name: HMI_PB_Auto
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.HMI_PB_Auto"
+    - Name: HMI_PB_Man
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.HMI_PB_Man"
+    - Name: HMI_PB_Extend
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.HMI_PB_Extend"
+    - Name: HMI_PB_Retract
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.HMI_PB_Retract"
+    - Name: HMI_PB_Reset
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.HMI_PB_Reset"
+    - Name: in_Man_Mode_FB
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.in_Man_Mode_FB"
+    - Name: in_Cylinder_Status_FB
+      Type: RAEtherNetIPTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.in_Cylinder_Status_FB"
+    - Name: out_Cylinder_Man_Mode_Enable
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.out_Cylinder_Man_Mode_Enable"
+    - Name: out_Cylinder_Extend_CMD
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.out_Cylinder_Extend_CMD"
+    - Name: out_Cylinder_Retracted_CMD
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.out_Cylinder_Retracted_CMD"
+    - Name: out_Cylinder_Reset_Req_CMD
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.out_Cylinder_Reset_Req_CMD"
+    - Name: ind_HMI_Cylinder_Fault
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.ind_HMI_Cylinder_Fault"
+    - Name: ind_HMI_Cylinder_Transition
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.ind_HMI_Cylinder_Transition"
+    - Name: ind_HMI_Cylinder_Extended
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.ind_HMI_Cylinder_Extended"
+    - Name: ind_HMI_Cylinder_Retracted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6714.aoi.ind_HMI_Cylinder_Retracted"
+- Name: V6716
+  Id: g=3be4190f0ad38419481ecfd638bdb132
+  Type: udt_HMI_Valve
+  DataType: udt_HMI_Valve
+  Children:
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "V6716.cfgTag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "V6716.cfg_Desc"
+  - Name: aoi
+    Type: aoi_HMI_Valve_2_POS
+    DataType: aoi_HMI_Valve_2_POS
+    Children:
+    - Name: Description
+      Type: RAEtherNetIPMetaTag
+      DataType: String
+      Value: "HMI - Interface Controls for a Double Solenoid Pneumatic Cylinder"
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.@Description"
+    - Name: EnableIn
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.EnableIn"
+      - Name: Description
+        Type: RAEtherNetIPMetaTag
+        DataType: String
+        Value: "Enable Input - System Defined Parameter"
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "V6716.aoi.EnableIn.@Description"
+    - Name: EnableOut
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.EnableOut"
+      - Name: Description
+        Type: RAEtherNetIPMetaTag
+        DataType: String
+        Value: "Enable Output - System Defined Parameter"
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "V6716.aoi.EnableOut.@Description"
+    - Name: in_System_Man_Mode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.in_System_Man_Mode"
+    - Name: HMI_PB_Auto
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.HMI_PB_Auto"
+    - Name: HMI_PB_Man
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.HMI_PB_Man"
+    - Name: HMI_PB_Extend
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.HMI_PB_Extend"
+    - Name: HMI_PB_Retract
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.HMI_PB_Retract"
+    - Name: HMI_PB_Reset
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.HMI_PB_Reset"
+    - Name: in_Man_Mode_FB
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.in_Man_Mode_FB"
+    - Name: in_Cylinder_Status_FB
+      Type: RAEtherNetIPTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.in_Cylinder_Status_FB"
+    - Name: out_Cylinder_Man_Mode_Enable
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.out_Cylinder_Man_Mode_Enable"
+    - Name: out_Cylinder_Extend_CMD
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.out_Cylinder_Extend_CMD"
+    - Name: out_Cylinder_Retracted_CMD
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.out_Cylinder_Retracted_CMD"
+    - Name: out_Cylinder_Reset_Req_CMD
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.out_Cylinder_Reset_Req_CMD"
+    - Name: ind_HMI_Cylinder_Fault
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.ind_HMI_Cylinder_Fault"
+    - Name: ind_HMI_Cylinder_Transition
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.ind_HMI_Cylinder_Transition"
+    - Name: ind_HMI_Cylinder_Extended
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.ind_HMI_Cylinder_Extended"
+    - Name: ind_HMI_Cylinder_Retracted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "V6716.aoi.ind_HMI_Cylinder_Retracted"

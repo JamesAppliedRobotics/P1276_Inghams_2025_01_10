@@ -1,0 +1,23 @@
+Name: TestDigital
+Type: FolderType
+Children:
+- Name: Alm1
+  Id: g=67fd4ac132dd37c62f1f111a815d302d
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: OFE
+  Id: g=f877bf9864d09af99f065588aa59d2e1
+  Type: AnalogItemType
+  DataType: Float
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+      Value: 100.0

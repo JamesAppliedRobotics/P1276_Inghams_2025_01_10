@@ -1,0 +1,20 @@
+Name: 'Program:P25_LayerPackingGantry'
+Type: FolderType
+Children:
+- Name: dropVacuum
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:P25_LayerPackingGantry.dropVacuum"
+  - Name: Description
+    Type: RAEtherNetIPMetaTag
+    DataType: String
+    Value: "LOCAL"
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Program:P25_LayerPackingGantry.dropVacuum.@Description"

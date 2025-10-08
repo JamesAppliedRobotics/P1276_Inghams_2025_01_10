@@ -1,0 +1,295 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: Op
+  Id: g=9ee23be204a1e70ba218c7cf08a5e95e
+  Type: UserType
+  Children:
+  - Name: MeasurementSystem
+    Id: g=17cfc014450573c5ce32dbd858c5dd27
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+  - Name: Language
+    Id: g=1b8416aa8e7c97de3744c17e3a50ea67
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: LocaleId
+    Id: g=5246f0be8a7030c95e8f0a14399b79b1
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Class: Reference
+    Type: HasGroup
+    Target: g=276ec3e37dd5fc96bbe6e5dbfdcd1db8
+- Name: Admin
+  Id: g=c0b711f0a8f2655fa631ee8fa8fa351d
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=5d6438948871c0028659b3c7a3b6ad16
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=cf72d359cf260caca9124a44b8cbcd14
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [204,27,177,103,87,115,57,125,248,44,238,21,196,159,189,29,193,249,91,86,72,184,92,96,70,64,100,92,155,79,95,226],
+         "Salt": [175,200,200,85,169,91,69,217,96,178,230,245,31,172,176,50,176,237,83,211,46,114,160,127,29,66,193,208,133,75,86,73]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=5629e3d682084970611544db23090952
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-06-13T23:14:34.9860552"
+    - Name: History
+      Id: g=c259184082a069cbe627540bffb302a7
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[204,27,177,103,87,115,57,125,248,44,238,21,196,159,189,29,193,249,91,86,72,184,92,96,70,64,100,92,155,79,95,226],"Salt":[175,200,200,85,169,91,69,217,96,178,230,245,31,172,176,50,176,237,83,211,46,114,160,127,29,66,193,208,133,75,86,73]}}]
+  - Name: LocaleId
+    Id: g=a00fc1ef77134e954139d1c4a4ad61ed
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-AU"
+  - Name: Language
+    Id: g=2eaafec3a7d3768a9336af936ee2c307
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-AU"
+  - Name: MeasurementSystem
+    Id: g=6900ecd1f28fec2d8df1cc89e83356e7
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+  - Class: Reference
+    Type: HasGroup
+    Target: g=dd4e858e892dcd274d102f280c880557
+  - Class: Reference
+    Type: HasGroup
+    Target: g=017cad3c348cb75095693bd58fbe83c5
+  - Class: Reference
+    Type: HasGroup
+    Target: g=17ddc84162706437afd9d4767d21ff61
+  - Class: Reference
+    Type: HasGroup
+    Target: g=276ec3e37dd5fc96bbe6e5dbfdcd1db8
+- Name: Applied
+  Id: g=f7ba4baf21572ea777f0b296bdb26bc1
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=0843d8487be9db4a38108c0bfb5d6d79
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=9783253022d3c97c99b2de0629d4dc14
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [205,140,30,91,5,210,207,113,129,83,61,219,209,100,145,214,96,76,194,186,94,164,248,163,116,46,29,66,56,92,150,215],
+         "Salt": [20,61,188,196,180,24,125,26,129,215,109,178,87,243,88,21,251,237,164,189,226,98,232,62,117,221,15,246,198,17,74,180]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=d1702180e8781778eb17a4c41b551ac6
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-06-16T14:29:48.8666283"
+    - Name: History
+      Id: g=8e4a7f4586e6e76720ac524f1b1bb9a2
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[205,140,30,91,5,210,207,113,129,83,61,219,209,100,145,214,96,76,194,186,94,164,248,163,116,46,29,66,56,92,150,215],"Salt":[20,61,188,196,180,24,125,26,129,215,109,178,87,243,88,21,251,237,164,189,226,98,232,62,117,221,15,246,198,17,74,180]}}]
+  - Name: LocaleId
+    Id: g=4978c2632fc1391756a5f400748ddc62
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-AU"
+  - Name: Language
+    Id: g=6b983b0e36b7d34fd79e5d8f52f08803
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-AU"
+  - Name: MeasurementSystem
+    Id: g=b27b3297c8a1f76b7f00cb0b08432ab1
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+  - Class: Reference
+    Type: HasGroup
+    Target: g=dd4e858e892dcd274d102f280c880557
+  - Class: Reference
+    Type: HasGroup
+    Target: g=017cad3c348cb75095693bd58fbe83c5
+  - Class: Reference
+    Type: HasGroup
+    Target: g=17ddc84162706437afd9d4767d21ff61
+  - Class: Reference
+    Type: HasGroup
+    Target: g=276ec3e37dd5fc96bbe6e5dbfdcd1db8
+- Name: Maint
+  Id: g=dc81b2ec7e2fc01437099ade7a45fba4
+  Type: UserType
+  Children:
+  - Name: LocaleId
+    Id: g=a18fd467939b008744e4789b93d8d429
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: Language
+    Id: g=73c5ea7b22d2659e5ed41736bc1068e2
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: MeasurementSystem
+    Id: g=3a7dac3c3e420c61250872691c793d32
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+- Name: Eng
+  Id: g=bcc786488a6122c82510ff627aa4dbf8
+  Type: UserType
+  Children:
+  - Name: LocaleId
+    Id: g=c29e9cdf9782b731c22ff2121d641c0c
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: Language
+    Id: g=b76fec6cda77e18edb87b96db47b15a0
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: MeasurementSystem
+    Id: g=6289de2f5fbf820308960ad20c2a10cd
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+  - Class: Reference
+    Type: HasGroup
+    Target: g=017cad3c348cb75095693bd58fbe83c5
+  - Class: Reference
+    Type: HasGroup
+    Target: g=17ddc84162706437afd9d4767d21ff61
+  - Class: Reference
+    Type: HasGroup
+    Target: g=276ec3e37dd5fc96bbe6e5dbfdcd1db8
+- Name: DEXA
+  Id: g=ccaae9faf23d7e9dbc134981ce8aa396
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=4a0a9fb91ead1b8fe227df8c63270b12
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=265fb24d6da6deb4620dfd3f07dd48f3
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [27,157,123,177,212,104,180,64,71,85,171,135,44,200,168,82,139,249,4,93,149,228,161,251,47,50,126,47,30,126,148,28],
+         "Salt": [232,146,16,226,129,175,190,109,39,249,39,198,117,214,34,15,167,144,31,122,83,218,194,242,186,208,1,221,150,24,58,17]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=bf8939725ebe9a69f4984df6adaaa388
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-06-16T14:28:20.9392928"
+    - Name: History
+      Id: g=4cffed396eac746e152730df0f22073c
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[27,157,123,177,212,104,180,64,71,85,171,135,44,200,168,82,139,249,4,93,149,228,161,251,47,50,126,47,30,126,148,28],"Salt":[232,146,16,226,129,175,190,109,39,249,39,198,117,214,34,15,167,144,31,122,83,218,194,242,186,208,1,221,150,24,58,17]}}]
+  - Name: LocaleId
+    Id: g=56bc029266da0ec2ddc7a46880789c6f
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-AU"
+  - Name: Language
+    Id: g=b57eba961674ac9392ec35d409d236ef
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-AU"
+  - Name: MeasurementSystem
+    Id: g=c9126dd52b6d8b117d4cb0785b5d2b2e
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+  - Class: Reference
+    Type: HasGroup
+    Target: g=dd4e858e892dcd274d102f280c880557
+  - Class: Reference
+    Type: HasGroup
+    Target: g=017cad3c348cb75095693bd58fbe83c5
+  - Class: Reference
+    Type: HasGroup
+    Target: g=17ddc84162706437afd9d4767d21ff61
+  - Class: Reference
+    Type: HasGroup
+    Target: g=276ec3e37dd5fc96bbe6e5dbfdcd1db8

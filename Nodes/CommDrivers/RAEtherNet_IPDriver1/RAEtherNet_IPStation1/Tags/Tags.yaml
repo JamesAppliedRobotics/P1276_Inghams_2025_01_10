@@ -1,0 +1,11 @@
+Name: Tags
+Id: g=acc89dadf9d8c0c713347dcb55770d16
+Type: FolderType
+Children:
+- File: Controller_Tags/Controller_Tags.yaml
+- File: Program_P20_TrayPickRobot2/Program_P20_TrayPickRobot2.yaml
+- File: Program_P21_TrayPickRobot1/Program_P21_TrayPickRobot1.yaml
+- File: Program_P22_SealIntegrity/Program_P22_SealIntegrity.yaml
+- File: Program_P25_LayerPackingGantry/Program_P25_LayerPackingGantry.yaml
+- File: Program_P26_Statistics/Program_P26_Statistics.yaml
+- File: Program_SafetyProgram/Program_SafetyProgram.yaml

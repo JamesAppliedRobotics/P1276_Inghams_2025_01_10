@@ -1,0 +1,74 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: HasSystemManager
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "!isempty({0})"
+    - Name: ns=7;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../System/System/Device/SystemManagerVersion"
+- Class: DataType
+  Name: DateAndTimeFormatEnum
+  Id: g=2b8aefbd5044037ab5530e31c4a29e1f
+  Supertype: Enumeration
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"NamespaceIndex":30,"TextId":"ShortDateTimeLocal"},"Description":{"LocaleId":"en-US","Text":"g"}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"NamespaceIndex":30,"TextId":"ExtendedDateTimeLocal"},"Description":{"LocaleId":"en-US","Text":"F"}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"NamespaceIndex":30,"TextId":"ShortDateTimeUtc"},"Description":{"LocaleId":"en-US","Text":"X"}}},{"TypeId":{"Id":7594},"Body":{"Value":3,"DisplayName":{"NamespaceIndex":30,"TextId":"ExtendedDateTimeUtc"},"Description":{"LocaleId":"en-US","Text":"x"}}},{"TypeId":{"Id":7594},"Body":{"Value":4,"DisplayName":{"NamespaceIndex":30,"TextId":"CompleteUniversalDateTimeUtc"},"Description":{"LocaleId":"en-US","Text":"U"}}},{"TypeId":{"Id":7594},"Body":{"Value":5,"DisplayName":{"NamespaceIndex":30,"TextId":"ShortDateLocal"},"Description":{"LocaleId":"en-US","Text":"p"}}},{"TypeId":{"Id":7594},"Body":{"Value":6,"DisplayName":{"NamespaceIndex":30,"TextId":"ExtendedDateLocal"},"Description":{"LocaleId":"en-US","Text":"P"}}},{"TypeId":{"Id":7594},"Body":{"Value":7,"DisplayName":{"NamespaceIndex":30,"TextId":"ShortDateUtc"},"Description":{"LocaleId":"en-US","Text":"d"}}},{"TypeId":{"Id":7594},"Body":{"Value":8,"DisplayName":{"NamespaceIndex":30,"TextId":"ExtendedDateUtc"},"Description":{"LocaleId":"en-US","Text":"D"}}},{"TypeId":{"Id":7594},"Body":{"Value":9,"DisplayName":{"NamespaceIndex":30,"TextId":"ShortTimeLocal"},"Description":{"LocaleId":"en-US","Text":"t"}}},{"TypeId":{"Id":7594},"Body":{"Value":10,"DisplayName":{"NamespaceIndex":30,"TextId":"ExtendedTimeLocal"},"Description":{"LocaleId":"en-US","Text":"T"}}},{"TypeId":{"Id":7594},"Body":{"Value":11,"DisplayName":{"NamespaceIndex":30,"TextId":"ShortTimeUtc"},"Description":{"LocaleId":"en-US","Text":"h"}}},{"TypeId":{"Id":7594},"Body":{"Value":12,"DisplayName":{"NamespaceIndex":30,"TextId":"ExtendedTimeUtc"},"Description":{"LocaleId":"en-US","Text":"H"}}}]
+- Class: DataType
+  Name: NumericFormatEnum
+  Id: g=8605b753e7cc493b7897779895a2aa5d
+  Supertype: Enumeration
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"NamespaceIndex":30,"TextId":"NumericalNoSeparator"},"Description":{"LocaleId":"en-US","Text":"d"}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"NamespaceIndex":30,"TextId":"NumericalThousandsSeparator"},"Description":{"LocaleId":"en-US","Text":"n"}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"NamespaceIndex":30,"TextId":"ExponentialNotation"},"Description":{"LocaleId":"en-US","Text":"e"}}},{"TypeId":{"Id":7594},"Body":{"Value":3,"DisplayName":{"NamespaceIndex":30,"TextId":"FixedPointNotation"},"Description":{"LocaleId":"en-US","Text":"f"}}},{"TypeId":{"Id":7594},"Body":{"Value":4,"DisplayName":{"NamespaceIndex":30,"TextId":"Percentage"},"Description":{"LocaleId":"en-US","Text":"p"}}}]
+- Class: DataType
+  Name: BinaryFormatEnum
+  Id: g=a052ec53bf3b73750e0f1d180e57c813
+  Supertype: Enumeration
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"NamespaceIndex":30,"TextId":"HexadecimalNotation"},"Description":{"LocaleId":"en-US","Text":"x"}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"NamespaceIndex":30,"TextId":"BinaryNotation"},"Description":{"LocaleId":"en-US","Text":"b"}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"NamespaceIndex":30,"TextId":"OctalNotation"},"Description":{"LocaleId":"en-US","Text":"o"}}}]
+- Class: DataType
+  Name: UpperLowerFormatEnum
+  Id: g=878ca1ebbddba146f860404c76f180db
+  Supertype: Enumeration
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":0,"DisplayName":{"NamespaceIndex":30,"TextId":"Lowercase"},"Description":{"LocaleId":"en-US","Text":"l"}}},{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"NamespaceIndex":30,"TextId":"Uppercase"},"Description":{"LocaleId":"en-US","Text":"u"}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"NamespaceIndex":30,"TextId":"PascalCase"},"Description":{"LocaleId":"en-US","Text":"t"}}},{"TypeId":{"Id":7594},"Body":{"Value":3,"DisplayName":{"NamespaceIndex":30,"TextId":"CaseIndependent"},"Description":{"LocaleId":"en-US","Text":"f"}}}]
+- File: TestDigital/TestDigital.yaml
+- File: IO_Types/IO_Types.yaml

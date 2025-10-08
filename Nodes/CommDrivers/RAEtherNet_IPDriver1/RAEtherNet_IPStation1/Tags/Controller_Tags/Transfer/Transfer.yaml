@@ -1,0 +1,341 @@
+Name: Transfer
+Type: FolderType
+Children:
+- Name: HMI_U6501
+  Id: g=eb469a2c82a762d6bd17ad7c7653c77c
+  Type: udt_HM_FESTO_CX
+  DataType: udt_HM_FESTO_CX
+  Children:
+  - Name: Connection_Faulted
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U6501.Connection_Faulted"
+  - Name: Input
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U6501.Input"
+  - Name: cfg_Tag_In
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[1].cfg_String"
+    - Name: 2
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[2].cfg_String"
+    - Name: 3
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[3].cfg_String"
+    - Name: 4
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[4].cfg_String"
+    - Name: 5
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[5].cfg_String"
+    - Name: 6
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[6].cfg_String"
+    - Name: 7
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_In[7].cfg_String"
+  - Name: cgf_Decs_In
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[1].cfg_String"
+    - Name: 2
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[2].cfg_String"
+    - Name: 3
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[3].cfg_String"
+    - Name: 4
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[4].cfg_String"
+    - Name: 5
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[5].cfg_String"
+    - Name: 6
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[6].cfg_String"
+    - Name: 7
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cgf_Decs_In[7].cfg_String"
+  - Name: Output
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    ValueRank: OneDimension
+    ArrayDimensions: [2]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U6501.Output"
+  - Name: cfg_Tag_Out
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [2]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_Out[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Tag_Out[1].cfg_String"
+  - Name: cfg_Desc_Out
+    Type: udt_cfg_String_8pt_Block
+    DataType: udt_cfg_String_8pt_Block
+    ValueRank: OneDimension
+    ArrayDimensions: [2]
+    Children:
+    - Name: 0
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Desc_Out[0].cfg_String"
+    - Name: 1
+      Type: udt_cfg_String_8pt_Block
+      DataType: udt_cfg_String_8pt_Block
+      Children:
+      - Name: cfg_String
+        Type: RAEtherNetIPTag
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [8]
+        Children:
+        - Name: SymbolName
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "HMI_U6501.cfg_Desc_Out[1].cfg_String"
+- File: Valves/Valves.yaml

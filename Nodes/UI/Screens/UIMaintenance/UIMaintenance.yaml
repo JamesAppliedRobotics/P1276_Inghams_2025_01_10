@@ -1,0 +1,12 @@
+Name: UIMaintenance
+Type: FolderType
+Children:
+- File: Infeed/Infeed.yaml
+- File: Outfeed/Outfeed.yaml
+- File: Seal_Integrity/Seal_Integrity.yaml
+- File: LayerBuild/LayerBuild.yaml
+- File: Transfer/Transfer.yaml
+- File: Labeling/Labeling.yaml
+- File: Gantry/Gantry.yaml
+- File: Robot_1/Robot_1.yaml
+- File: Robot_2/Robot_2.yaml

@@ -1,0 +1,15 @@
+Name: PLC_System
+Type: FolderType
+Children:
+- Name: Clocks
+  Type: AOI_Clocks
+  DataType: AOI_Clocks
+  Children:
+  - Name: Flash_500_500
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Clocks.Flash_500_500"

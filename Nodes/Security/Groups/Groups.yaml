@@ -1,0 +1,20 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: Administrator
+  Id: g=dd4e858e892dcd274d102f280c880557
+  Type: GroupType
+  Children:
+  - Class: Reference
+    Type: HasRole
+    Target: g=c2faba55d06e83250a202240e15b7a03
+- Name: Maintenance
+  Id: g=17ddc84162706437afd9d4767d21ff61
+  Type: GroupType
+- Name: Engineer
+  Id: g=017cad3c348cb75095693bd58fbe83c5
+  Type: GroupType
+- Name: Operator
+  Id: g=276ec3e37dd5fc96bbe6e5dbfdcd1db8
+  Type: GroupType

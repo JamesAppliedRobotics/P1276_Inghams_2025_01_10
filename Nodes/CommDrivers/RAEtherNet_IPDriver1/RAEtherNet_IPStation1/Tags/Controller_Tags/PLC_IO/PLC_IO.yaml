@@ -1,0 +1,1377 @@
+Name: PLC_IO
+Type: FolderType
+Children:
+- Name: HMI_U4091
+  Id: g=56f914c0167d14bc2fee2bf9d46e5aae
+  Type: udt_HM_1734_IB8S
+  DataType: udt_HM_1734_IB8S
+  Children:
+  - Name: Module
+    Type: 'AB:1734_IB8S_Safety2:I:0'
+    DataType: 'AB:1734_IB8S_Safety2:I:0'
+    Children:
+    - Name: RunMode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.RunMode"
+    - Name: ConnectionFaulted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.ConnectionFaulted"
+    - Name: Pt00Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt00Data"
+    - Name: Pt01Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt01Data"
+    - Name: Pt02Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt02Data"
+    - Name: Pt03Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt03Data"
+    - Name: Pt04Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt04Data"
+    - Name: Pt05Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt05Data"
+    - Name: Pt06Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt06Data"
+    - Name: Pt07Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt07Data"
+    - Name: Pt00Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt00Status"
+    - Name: Pt01Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt01Status"
+    - Name: Pt02Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt02Status"
+    - Name: Pt03Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt03Status"
+    - Name: Pt04Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt04Status"
+    - Name: Pt05Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt05Status"
+    - Name: Pt06Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt06Status"
+    - Name: Pt07Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4091.Module.Pt07Status"
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4091.cfgTag"
+  - Name: cfgDesc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4091.cfgDesc"
+- Name: HMI_U4071
+  Id: g=701ac8c7a459fe3dbf14cb64e75fbf10
+  Type: udt_HM_1734_IB8S
+  DataType: udt_HM_1734_IB8S
+  Children:
+  - Name: Module
+    Type: 'AB:1734_IB8S_Safety2:I:0'
+    DataType: 'AB:1734_IB8S_Safety2:I:0'
+    Children:
+    - Name: RunMode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.RunMode"
+    - Name: ConnectionFaulted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.ConnectionFaulted"
+    - Name: Pt00Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt00Data"
+    - Name: Pt01Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt01Data"
+    - Name: Pt02Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt02Data"
+    - Name: Pt03Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt03Data"
+    - Name: Pt04Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt04Data"
+    - Name: Pt05Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt05Data"
+    - Name: Pt06Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt06Data"
+    - Name: Pt07Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt07Data"
+    - Name: Pt00Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt00Status"
+    - Name: Pt01Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt01Status"
+    - Name: Pt02Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt02Status"
+    - Name: Pt03Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt03Status"
+    - Name: Pt04Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt04Status"
+    - Name: Pt05Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt05Status"
+    - Name: Pt06Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt06Status"
+    - Name: Pt07Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4071.Module.Pt07Status"
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4071.cfgTag"
+  - Name: cfgDesc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4071.cfgDesc"
+- Name: HMI_U4211
+  Id: g=d666ab6e2d2d3434d7f0b4141dce91c1
+  Type: udt_HM_1734_IB8
+  DataType: udt_HM_1734_IB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4211.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4211.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4211.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4211.cfg_Desc"
+- Name: HMI_U4221
+  Id: g=a8253e6d06609dd50c5a82a3fc3c2301
+  Type: udt_HM_1734_IB8
+  DataType: udt_HM_1734_IB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4221.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4221.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4221.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4221.cfg_Desc"
+- Name: HMI_U4131
+  Id: g=781dca589c169257d2944c7b45dbc239
+  Type: udt_HM_1734_OB8S
+  DataType: udt_HM_1734_OB8S
+  Children:
+  - Name: ModuleSts
+    Type: 'AB:1734_OB8S_Safety1:I:0'
+    DataType: 'AB:1734_OB8S_Safety1:I:0'
+    Children:
+    - Name: RunMode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.RunMode"
+    - Name: ConnectionFaulted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.ConnectionFaulted"
+    - Name: Pt00OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt00OutputStatus"
+    - Name: Pt01OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt01OutputStatus"
+    - Name: Pt02OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt02OutputStatus"
+    - Name: Pt03OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt03OutputStatus"
+    - Name: Pt04OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt04OutputStatus"
+    - Name: Pt05OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt05OutputStatus"
+    - Name: Pt06OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt06OutputStatus"
+    - Name: Pt07OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleSts.Pt07OutputStatus"
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4131.cfgTag"
+  - Name: cfgDescription
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4131.cfgDescription"
+  - Name: ModuleOut
+    Type: 'AB:1734_OB8S:O:0'
+    DataType: 'AB:1734_OB8S:O:0'
+    Children:
+    - Name: Pt00Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt00Data"
+    - Name: Pt01Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt01Data"
+    - Name: Pt02Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt02Data"
+    - Name: Pt03Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt03Data"
+    - Name: Pt04Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt04Data"
+    - Name: Pt05Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt05Data"
+    - Name: Pt06Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt06Data"
+    - Name: Pt07Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4131.ModuleOut.Pt07Data"
+- Name: HMI_U4151
+  Id: g=4fe2da46cfac63ce839c4e412e8d232c
+  Type: udt_HM_1734_OB8S
+  DataType: udt_HM_1734_OB8S
+  Children:
+  - Name: ModuleSts
+    Type: 'AB:1734_OB8S_Safety1:I:0'
+    DataType: 'AB:1734_OB8S_Safety1:I:0'
+    Children:
+    - Name: RunMode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.RunMode"
+    - Name: ConnectionFaulted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.ConnectionFaulted"
+    - Name: Pt00OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt00OutputStatus"
+    - Name: Pt01OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt01OutputStatus"
+    - Name: Pt02OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt02OutputStatus"
+    - Name: Pt03OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt03OutputStatus"
+    - Name: Pt04OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt04OutputStatus"
+    - Name: Pt05OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt05OutputStatus"
+    - Name: Pt06OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt06OutputStatus"
+    - Name: Pt07OutputStatus
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleSts.Pt07OutputStatus"
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4151.cfgTag"
+  - Name: cfgDescription
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4151.cfgDescription"
+  - Name: ModuleOut
+    Type: 'AB:1734_OB8S:O:0'
+    DataType: 'AB:1734_OB8S:O:0'
+    Children:
+    - Name: Pt00Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt00Data"
+    - Name: Pt01Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt01Data"
+    - Name: Pt02Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt02Data"
+    - Name: Pt03Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt03Data"
+    - Name: Pt04Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt04Data"
+    - Name: Pt05Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt05Data"
+    - Name: Pt06Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt06Data"
+    - Name: Pt07Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4151.ModuleOut.Pt07Data"
+- Name: HMI_U4201
+  Id: g=50266af1f6e7a39eda21cf679440a08c
+  Type: udt_HM_1734_IB8
+  DataType: udt_HM_1734_IB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4201.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4201.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4201.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4201.cfg_Desc"
+- Name: HMI_U4031
+  Id: g=b74e144b57514344b33d17847431626d
+  Type: udt_HM_1734_IB8S
+  DataType: udt_HM_1734_IB8S
+  Children:
+  - Name: Module
+    Type: 'AB:1734_IB8S_Safety2:I:0'
+    DataType: 'AB:1734_IB8S_Safety2:I:0'
+    Children:
+    - Name: RunMode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.RunMode"
+    - Name: ConnectionFaulted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.ConnectionFaulted"
+    - Name: Pt00Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt00Data"
+    - Name: Pt01Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt01Data"
+    - Name: Pt02Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt02Data"
+    - Name: Pt03Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt03Data"
+    - Name: Pt04Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt04Data"
+    - Name: Pt05Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt05Data"
+    - Name: Pt06Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt06Data"
+    - Name: Pt07Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt07Data"
+    - Name: Pt00Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt00Status"
+    - Name: Pt01Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt01Status"
+    - Name: Pt02Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt02Status"
+    - Name: Pt03Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt03Status"
+    - Name: Pt04Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt04Status"
+    - Name: Pt05Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt05Status"
+    - Name: Pt06Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt06Status"
+    - Name: Pt07Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4031.Module.Pt07Status"
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4031.cfgTag"
+  - Name: cfgDesc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4031.cfgDesc"
+- Name: HMI_U4051
+  Id: g=22047e70d692bbbd602cc9e4f640dc39
+  Type: udt_HM_1734_IB8S
+  DataType: udt_HM_1734_IB8S
+  Children:
+  - Name: Module
+    Type: 'AB:1734_IB8S_Safety2:I:0'
+    DataType: 'AB:1734_IB8S_Safety2:I:0'
+    Children:
+    - Name: RunMode
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.RunMode"
+    - Name: ConnectionFaulted
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.ConnectionFaulted"
+    - Name: Pt00Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt00Data"
+    - Name: Pt01Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt01Data"
+    - Name: Pt02Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt02Data"
+    - Name: Pt03Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt03Data"
+    - Name: Pt04Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt04Data"
+    - Name: Pt05Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt05Data"
+    - Name: Pt06Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt06Data"
+    - Name: Pt07Data
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt07Data"
+    - Name: Pt00Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt00Status"
+    - Name: Pt01Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt01Status"
+    - Name: Pt02Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt02Status"
+    - Name: Pt03Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt03Status"
+    - Name: Pt04Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt04Status"
+    - Name: Pt05Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt05Status"
+    - Name: Pt06Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt06Status"
+    - Name: Pt07Status
+      Type: RAEtherNetIPTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "HMI_U4051.Module.Pt07Status"
+  - Name: cfgTag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4051.cfgTag"
+  - Name: cfgDesc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4051.cfgDesc"
+- Name: HMI_U4231
+  Id: g=6db750506e2364b8fb0beca07790ef88
+  Type: udt_HM_1734_IB8
+  DataType: udt_HM_1734_IB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4231.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4231.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4231.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4231.cfg_Desc"
+- Name: HMI_U4261
+  Id: g=ec995828e2214953d1d9341cd765f674
+  Type: udt_HM_1734_OB8
+  DataType: udt_HM_1734_OB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4261.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4261.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4261.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4261.cfg_Desc"
+- Name: HMI_U4251
+  Id: g=c5386cc4fc4b187744bdd3cf2009b8d9
+  Type: udt_HM_1734_OB8
+  DataType: udt_HM_1734_OB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4251.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4251.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4251.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4251.cfg_Desc"
+- Name: HMI_U4271
+  Id: g=bbded0f126cda046bd6c4fa96daca0eb
+  Type: udt_HM_1734_OB8
+  DataType: udt_HM_1734_OB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4271.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4271.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4271.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4271.cfg_Desc"
+- Name: HMI_U4281
+  Id: g=bf9afbb340678257442c71510ed8d9fe
+  Type: udt_HM_1734_OB8
+  DataType: udt_HM_1734_OB8
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: SByte
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4281.Data"
+  - Name: ModuleSts
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4281.ModuleSts"
+  - Name: cfg_Tag
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4281.cfg_Tag"
+  - Name: cfg_Desc
+    Type: RAEtherNetIPTag
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [8]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "HMI_U4281.cfg_Desc"
